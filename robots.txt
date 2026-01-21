@@ -1,0 +1,28 @@
+# Robots.txt for Zaid Khaza'leh Portfolio
+
+# Allow all bots
+User-agent: *
+Allow: /
+
+# Specific rules for common bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Disallow admin and private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://example.com/sitemap.xml
+
+# Comment: This is a public portfolio, all content is indexable

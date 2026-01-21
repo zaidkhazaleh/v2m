@@ -1,0 +1,72 @@
+{
+  "name": "Zaid Khaza'leh - Futuristic Portfolio",
+  "short_name": "Zaid Khaza'leh",
+  "description": "موقع شخصي بتصميم تقني مستقبلي مع تأثيرات Neon و Glassmorphism",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e27",
+  "theme_color": "#00d9ff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "screenshots": [
+    {
+      "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Instagram",
+      "short_name": "Instagram",
+      "description": "Open Instagram profile",
+      "url": "https://instagram.com/zd6",
+      "icons": [
+        {
+          "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Telegram",
+      "short_name": "Telegram",
+      "description": "Open Telegram profile",
+      "url": "https://t.me/JJ1JJ",
+      "icons": [
+        {
+          "src": "https://alakbar-store.com/public/uploads/files/rmSndwxGWCV_zZh.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
